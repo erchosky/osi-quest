@@ -15,6 +15,10 @@ Combina estudio guiado, juegos, repaso y seguimiento del progreso. La versión 3
 
 ---
 
+## Por dónde empezaría
+
+Si vienes de clase, yo empezaría por la historia de montar una red en casa. Después puedes saltar a un reto concreto o volver al repaso de una capa. Me interesa que puedas explicar qué ocurre en cada paso con un ejemplo, como cuando el móvil se conecta al router.
+
 ## Qué puedes hacer
 
 La versión 3.9.5 mejora la respuesta de la app cuando tienes mucho historial de progreso. La versión 3.8 añadió instalación/offline, temas, inspector hexadecimal, sprint de 60 segundos y práctica por capa. [Cambios de la versión 3.9.5](docs/RENDIMIENTO-3.9.5.md) · [Guía de la versión 3.8](docs/VERSION-3.8.md).
