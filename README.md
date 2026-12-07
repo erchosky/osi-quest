@@ -1,5 +1,10 @@
 # OSI Quest
 
+El modelo OSI es de esas cosas que puedes memorizar para el examen y al día siguiente no acordarte de nada. Así que hice una webapp para aprenderlo de otra forma, viendo qué pasa desde que mandas algo por la red hasta que llega al otro lado.
+
+Tiene lecciones con ejemplos del día a día, una historia en la que vas montando tu propia red de casa, juegos, retos, repasos y seguimiento del progreso. La idea es que entiendas por qué existe cada capa y no simplemente que te aprendas los siete nombres.
+
+
 Una aplicación en español para aprender redes desde cero y comprender las siete capas del modelo OSI con ejemplos, lecciones y actividades.
 
 Combina estudio guiado, juegos, repaso y seguimiento del progreso. La versión 3.9.5 mejora el rendimiento cuando se acumula historial; consulta [sus cambios](docs/RENDIMIENTO-3.9.5.md).
