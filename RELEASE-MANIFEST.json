@@ -372,14 +372,6 @@
     "sha256": "a7539bb7eac773d61cbc5e8b6bc07d87d52cac4246527cc38367e0d0514af471"
   },
   {
-    "path": "docs/AUDITORIA-3.9.md",
-    "sha256": "d81f20d31245eb8641141b6ff6cb921c40ae7b6c75116a5fa541b2aba1102db2"
-  },
-  {
-    "path": "docs/AUDITORIAS.md",
-    "sha256": "34c04aacfc0463b3b12436191a97eb2b6fcfd5785ddc0ecf260ed7ac537faa98"
-  },
-  {
     "path": "docs/CONTENIDO-3.9.1.md",
     "sha256": "a9062a1407a820ed0fe7179dd78a3503937e388fcd397a3c4d9db8f8229835d2"
   },
