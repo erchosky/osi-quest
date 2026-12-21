@@ -1,4 +1,4 @@
-> ARCHIVO HISTÓRICO (versiones 3.1–3.8). Ninguna afirmación de esta página describe por sí sola la entrega actual. La revisión vigente está en [AUDITORIA-3.9.md](AUDITORIA-3.9.md).
+> ARCHIVO HISTÓRICO (versiones 3.1–3.8). Ninguna afirmación de esta página describe por sí sola la entrega actual.
 
 
 # Validación de OSI Quest 3.7

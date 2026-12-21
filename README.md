@@ -208,7 +208,7 @@ OSI es un modelo conceptual, no siete programas separados. Se explican sus lími
 
 ## Revisión de auditorías
 
-La entrega incorpora las correcciones relacionadas con esta ampliación. [Revisión de las auditorías](docs/AUDITORIAS.md) distingue los problemas corregidos, afirmaciones no reproducidas y mejoras pendientes. No declara resueltos todos los puntos de los informes.
+La entrega incorpora las correcciones relacionadas con esta ampliación.
 
 ## Rendimiento y seguridad
 
