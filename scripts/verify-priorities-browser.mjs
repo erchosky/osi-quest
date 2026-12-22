@@ -442,7 +442,7 @@ async function lessonChecks() {
       check(
         `Study check ${id} cannot earn XP or contaminate assessment statistics`,
         (await state(page)).xp === beforeXP &&
-          JSON.stringify((await stored(page)).stats) === JSON.stringify(before?.stats ?? {}),
+          JSON.stringify((await stored(page))?.stats ?? {}) === JSON.stringify(before?.stats ?? {}),
       );
     }
     await route(page, 'study/url');
