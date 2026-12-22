@@ -27,7 +27,7 @@
 .lesson-route summary,
 .lesson-mobile-toc summary {
   min-height: 44px;
-  font-size: 13px;
+  font-size: 14px;
 }
 .lesson-nav {
   max-height: calc(100dvh - 48px);
@@ -68,7 +68,7 @@
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 8px;
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 600;
 }
 .lesson-reading-meter progress {
@@ -82,7 +82,7 @@
 .teach-back small {
   display: block;
   color: var(--muted);
-  font-size: 12px;
+  font-size: 13px;
   line-height: 1.6;
 }
 .teach-back {
@@ -97,7 +97,7 @@
 .teach-back label {
   display: block;
   margin: 18px 0 8px;
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 600;
 }
 .teach-back textarea {
@@ -124,12 +124,12 @@
 }
 .lesson-resume p:not(.eyebrow) {
   color: var(--muted);
-  font-size: 13px;
+  font-size: 14px;
   margin-top: 6px;
 }
 .lesson-check .answer span {
   margin-left: auto;
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 700;
 }
 @media (max-width: 900px) {
@@ -177,7 +177,7 @@
     width: 100%;
   }
   .unit-row p {
-    font-size: 13px;
+    font-size: 14px;
     line-height: 1.5;
   }
 }

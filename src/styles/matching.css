@@ -20,7 +20,7 @@
   margin: 9px 0 12px;
 }
 .matching-heading .subtle {
-  font-size: 13px;
+  font-size: 14px;
   max-width: 560px;
 }
 .matching-heading > .badge {
@@ -33,7 +33,7 @@
   border-radius: 10px;
   background: var(--soft);
   color: var(--green);
-  font-size: 13px;
+  font-size: 14px;
   min-height: 48px;
 }
 .matching-board {
@@ -43,7 +43,7 @@
   align-items: start;
 }
 .matching-board h2 {
-  font-size: 14px;
+  font-size: 15px;
   margin: 0 0 14px;
 }
 .matching-task-list,
@@ -84,7 +84,7 @@
   align-items: center;
   gap: 10px;
   color: var(--muted);
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   font-weight: 700;
   letter-spacing: 0.08em;
 }
@@ -97,19 +97,19 @@
   width: 24px;
   height: 24px;
   flex-shrink: 0;
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
 }
 .matching-task strong {
-  font-size: 14px;
+  font-size: 15px;
   line-height: 1.4;
 }
 .matching-prompt {
-  font-size: 12px;
+  font-size: 13px;
   color: var(--muted);
   line-height: 1.6;
 }
 .matching-destination {
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   font-weight: 700;
   color: var(--green);
 }
@@ -138,12 +138,12 @@
 }
 .matching-layer strong {
   display: block;
-  font-size: 13px;
+  font-size: 14px;
 }
 .matching-layer small {
   display: block;
   color: var(--muted);
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   margin-top: 4px;
 }
 .matching-task.is-selected,
@@ -160,7 +160,7 @@
   border-color: var(--line);
 }
 .matching-column-tip {
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   color: var(--muted);
   padding: 16px 3px 0;
   line-height: 1.7;
@@ -168,11 +168,11 @@
 .matching-piece > .feedback,
 .matching-piece > .hint {
   margin: 9px 0 0;
-  font-size: 12px;
+  font-size: 13px;
   padding: 13px;
 }
 .matching-piece .feedback p {
-  font-size: 12px;
+  font-size: 13px;
 }
 .matching-panel > .reward-hud {
   margin-top: 22px;
@@ -181,7 +181,7 @@
   margin-top: 10px;
   min-height: 36px;
   padding: 8px 12px;
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
 }
 .matching-panel .game-actions .small-note {
   max-width: 330px;
@@ -207,7 +207,7 @@
     gap: 20px;
   }
   .matching-board h2 {
-    font-size: 12px;
+    font-size: 13px;
   }
   .matching-task {
     padding: 12px;
@@ -216,7 +216,7 @@
     font-size: 15px;
   }
   .matching-prompt {
-    font-size: 13px;
+    font-size: 14px;
   }
   .matching-layer {
     padding: 10px 7px;
@@ -227,20 +227,20 @@
     width: 23px;
     height: 27px;
     border-radius: 6px;
-    font-size: 0.75rem;
+    font-size: 0.8125rem;
   }
   .matching-layer strong {
-    font-size: 0.75rem;
+    font-size: 0.8125rem;
     overflow-wrap: anywhere;
   }
   .matching-layer small {
-    font-size: 0.75rem;
+    font-size: 0.8125rem;
   }
   .matching-layer-column {
     display: none;
   }
   .matching-column-tip {
-    font-size: 0.75rem;
+    font-size: 0.8125rem;
   }
   .matching-mobile-copy {
     display: inline;
@@ -260,7 +260,7 @@
     padding-top: 20px;
   }
   .matching-mobile-controls label {
-    font-size: 13px;
+    font-size: 14px;
     font-weight: 650;
   }
   .matching-mobile-controls select {
@@ -281,7 +281,7 @@
     flex: 1;
     min-height: 48px;
     padding: 10px;
-    font-size: 12px;
+    font-size: 13px;
   }
 }
 @media (prefers-reduced-motion: reduce) {

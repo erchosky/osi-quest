@@ -17,7 +17,7 @@
 }
 .explore-card p {
   color: var(--muted);
-  font-size: 13px;
+  font-size: 14px;
   margin: 10px 0 16px;
 }
 .explore-card:hover {
@@ -37,7 +37,7 @@
 .lab-step-tabs button {
   border: 1px solid var(--line);
   background: var(--soft);
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   padding: 8px 12px;
   border-radius: 7px;
 }
@@ -70,11 +70,11 @@
   margin-bottom: 17px;
 }
 .envelope strong {
-  font-size: 13px;
+  font-size: 14px;
 }
 .envelope span,
 .envelope footer {
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   color: var(--muted);
 }
 .envelope-data {
@@ -112,7 +112,7 @@
   overflow: hidden;
 }
 .signal-display span {
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   font-family: monospace;
   overflow-wrap: anywhere;
 }
@@ -128,18 +128,18 @@
   stroke-width: 3;
 }
 .signal-display p {
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   color: var(--muted);
 }
 .lab-explanation h2 {
   margin: 15px 0;
 }
 .lab-explanation > p {
-  font-size: 14px;
+  font-size: 15px;
   color: var(--muted);
 }
 .lab-explanation .small-note {
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
 }
 .lab-explanation .text-link {
   display: inline-block;
@@ -156,7 +156,7 @@
   gap: 25px;
   margin: 30px 0;
   text-align: center;
-  font-size: 12px;
+  font-size: 13px;
 }
 .journey-track > span {
   padding: 12px 18px;
@@ -176,7 +176,7 @@
 }
 .journey-line span {
   display: block;
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   color: var(--muted);
   border-bottom: 1px dashed var(--line);
 }
@@ -219,7 +219,7 @@
   background: var(--white);
   border: 1px solid var(--line);
   border-radius: 50%;
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
 }
 .journey-dots button:nth-child(8) {
   margin-left: 10px;
@@ -235,7 +235,7 @@
 }
 .search-field > span {
   display: block;
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 650;
   margin-bottom: 8px;
 }
@@ -246,7 +246,7 @@
   border-radius: 10px;
   background: var(--white);
   color: var(--ink);
-  font-size: 14px;
+  font-size: 15px;
 }
 .glossary-grid {
   display: grid;
@@ -262,7 +262,7 @@
   margin: 15px 0 12px;
 }
 .glossary-term p {
-  font-size: 12px;
+  font-size: 13px;
   color: var(--muted);
   line-height: 1.8;
 }
@@ -273,7 +273,7 @@
   margin: 10px 0 15px;
 }
 .sources-panel p {
-  font-size: 13px;
+  font-size: 14px;
   color: var(--muted);
   max-width: 650px;
 }
@@ -282,7 +282,7 @@
   flex-wrap: wrap;
   gap: 15px 25px;
   margin-top: 20px;
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 600;
 }
 .source-links a:hover {

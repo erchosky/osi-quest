@@ -18,7 +18,7 @@
   margin: 6px 0 9px;
 }
 .story-entry p:not(.eyebrow) {
-  font-size: 13px;
+  font-size: 14px;
   color: var(--muted);
 }
 .story-entry-symbol {
@@ -67,7 +67,7 @@
   margin-top: 12px;
 }
 .network-heading p {
-  font-size: 12px;
+  font-size: 13px;
   color: var(--muted);
   margin-top: 9px;
 }
@@ -112,11 +112,11 @@
   background: var(--soft);
 }
 .network-part strong {
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   line-height: 1.4;
 }
 .network-part small {
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
 }
 .network-detail {
   background: var(--soft);
@@ -124,7 +124,7 @@
   border-radius: 12px;
   margin-top: 22px;
   min-height: 125px;
-  font-size: 13px;
+  font-size: 14px;
 }
 .network-detail p {
   margin: 7px 0;
@@ -160,11 +160,11 @@
   font-size: 22px;
 }
 .story-chapter p {
-  font-size: 13px;
+  font-size: 14px;
   color: var(--muted);
 }
 .story-chapter small {
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   color: var(--muted);
 }
 .story-chapter .button,
@@ -204,7 +204,7 @@
   border-radius: 14px;
   padding: 24px;
   margin: 25px 0;
-  font-size: 14px;
+  font-size: 15px;
 }
 .story-analogy p {
   margin-top: 10px;
@@ -217,11 +217,11 @@
 }
 .story-chapter-aside p,
 .story-chapter-aside li {
-  font-size: 13px;
+  font-size: 14px;
   color: var(--muted);
 }
 .story-lesson .small-note {
-  font-size: 12px;
+  font-size: 13px;
   margin-top: 18px;
 }
 .story-unlock-list {
@@ -241,7 +241,7 @@
   border: 1px dashed var(--line);
   border-radius: 9px;
   padding: 13px;
-  font-size: 12px;
+  font-size: 13px;
   color: var(--ink);
 }
 .story-unlock.is-unlocked {
@@ -251,7 +251,7 @@
   color: var(--ink);
 }
 .story-unlock small {
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
 }
 .story-unlock > span:last-child {
   margin-left: auto;
@@ -263,7 +263,7 @@
   margin: 15px 0;
 }
 .story-round-context p {
-  font-size: 12px;
+  font-size: 13px;
   color: var(--muted);
   margin-top: 10px;
 }

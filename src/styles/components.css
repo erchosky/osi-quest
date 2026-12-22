@@ -14,7 +14,7 @@
   border-radius: 10px;
   padding: 11px 18px;
   min-height: 44px;
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 700;
   line-height: 1.5;
   transition:
@@ -63,7 +63,7 @@
   background: var(--soft);
   color: var(--muted);
   border: 1px solid var(--line);
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   font-weight: 700;
   line-height: 1.5;
   display: inline-block;
@@ -106,7 +106,7 @@
   color: var(--muted);
 }
 .section-heading .subtle {
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
 }
 .panel > .section-heading:first-child {
   margin-top: 0;
@@ -120,7 +120,7 @@
   border-top: 1px solid var(--line);
   padding-top: 17px;
   margin-top: 26px;
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   color: var(--muted);
   display: flex;
   justify-content: space-between;
@@ -135,7 +135,7 @@
   margin-top: 20px;
 }
 .tip-card p {
-  font-size: 13px;
+  font-size: 14px;
   margin-top: 9px;
   color: var(--ink);
 }
@@ -155,7 +155,7 @@
   border-radius: 12px;
   padding: 18px;
   margin: 20px 0;
-  font-size: 13px;
+  font-size: 14px;
 }
 .notice p,
 .hint p {
@@ -171,7 +171,7 @@
   margin: 20px 0;
   border: 1px solid;
   border-radius: 12px;
-  font-size: 14px;
+  font-size: 15px;
 }
 .feedback p {
   margin-top: 7px;
@@ -201,7 +201,7 @@
   padding: 9px 12px;
   background: var(--layer-tint);
   border: 1px solid transparent;
-  font-size: 12px;
+  font-size: 13px;
 }
 .layer-row:hover,
 .layer-row.current {
@@ -212,14 +212,14 @@
   font-weight: 800;
   width: 22px;
   height: 25px;
-  font-size: 13px;
+  font-size: 14px;
   border-radius: 4px;
 }
 .layer-row strong {
   font-weight: 600;
 }
 .layer-row .layer-verb {
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   margin-left: auto;
   color: var(--muted);
 }

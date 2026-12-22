@@ -21,7 +21,7 @@
 }
 .activity-card p {
   color: var(--muted);
-  font-size: 12px;
+  font-size: 13px;
   flex: 1;
 }
 .activity-card .card-footer {
@@ -52,7 +52,7 @@
   border-radius: 50%;
   background: var(--soft);
   color: var(--muted);
-  font-size: 12px;
+  font-size: 13px;
   flex-shrink: 0;
   margin-right: 3px;
 }
@@ -60,7 +60,7 @@
   font-size: 17px;
 }
 .setup-step p {
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   color: var(--muted);
   margin-top: 5px;
 }
@@ -108,16 +108,16 @@ input[type='radio'] {
 .difficulty-options strong,
 .case-options strong {
   display: block;
-  font-size: 14px;
+  font-size: 15px;
 }
 .difficulty-options .badge {
   margin-left: 8px;
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
 }
 .difficulty-options small,
 .case-options small {
   display: block;
-  font-size: 12px;
+  font-size: 13px;
   color: var(--muted);
   margin-top: 6px;
 }
@@ -125,7 +125,7 @@ input[type='radio'] {
   display: flex;
   flex-wrap: wrap;
   gap: 13px;
-  font-size: 12px;
+  font-size: 13px;
 }
 .segmented label {
   display: flex;
@@ -141,7 +141,7 @@ input[type='radio'] {
   margin-top: 30px;
 }
 .setup-start p {
-  font-size: 12px;
+  font-size: 13px;
   color: var(--muted);
   margin-bottom: 18px;
 }
@@ -150,7 +150,7 @@ input[type='radio'] {
 }
 .setup-aside p,
 .setup-aside li {
-  font-size: 13px;
+  font-size: 14px;
   color: var(--muted);
 }
 .setup-aside p {
@@ -188,7 +188,7 @@ input[type='radio'] {
   letter-spacing: -0.025em;
 }
 .case-context {
-  font-size: 13px;
+  font-size: 14px;
   color: var(--muted);
   margin-top: 15px;
   padding: 12px 15px;
@@ -208,7 +208,7 @@ input[type='radio'] {
   align-items: center;
   text-align: left;
   gap: 13px;
-  font-size: 14px;
+  font-size: 15px;
   line-height: 1.55;
   min-height: 52px;
   opacity: 1;
@@ -218,7 +218,7 @@ input[type='radio'] {
   background: var(--soft);
 }
 .answer-letter {
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   font-weight: 700;
   border: 1px solid var(--line);
   border-radius: 6px;
@@ -269,7 +269,7 @@ input[type='radio'] {
   border: 1px solid var(--line);
   background: var(--white);
   border-radius: 8px;
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
 }
 .exam-number.answered {
   background: var(--soft);
@@ -301,7 +301,7 @@ input[type='radio'] {
   border-bottom: 1px solid var(--line);
   background: none;
   text-align: left;
-  font-size: 12px;
+  font-size: 13px;
 }
 .exam-review-row > span:nth-child(2) {
   flex: 1;
@@ -335,10 +335,10 @@ input[type='radio'] {
   border-radius: 8px;
   padding: 10px;
   color: var(--muted);
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
 }
 .order-slot span {
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   color: var(--muted);
 }
 .order-slot.next {
@@ -362,7 +362,7 @@ input[type='radio'] {
   background: var(--soft);
   padding: 9px 13px;
   border-radius: 8px;
-  font-size: 12px;
+  font-size: 13px;
 }
 .layer-choice:not(:disabled):hover {
   background: var(--lime);
@@ -400,7 +400,7 @@ input[type='radio'] {
   line-height: 1.3;
 }
 .result-stats span {
-  font-size: 12px;
+  font-size: 13px;
   color: var(--muted);
 }
 .result-hero .button-row {
@@ -420,7 +420,7 @@ input[type='radio'] {
   align-items: center;
   gap: 14px;
   cursor: pointer;
-  font-size: 13px;
+  font-size: 14px;
 }
 .review-card summary strong {
   line-height: 1.6;
@@ -432,7 +432,7 @@ input[type='radio'] {
 }
 .review-body {
   padding-top: 20px;
-  font-size: 13px;
+  font-size: 14px;
   color: var(--muted);
 }
 .review-body .text-link {
@@ -484,7 +484,7 @@ input[type='radio'] {
   background: var(--white);
   color: var(--muted);
   border-radius: 9px;
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   font-weight: 600;
 }
 .activity-filters button[aria-pressed='true'] {
@@ -507,7 +507,7 @@ input[type='radio'] {
 }
 .difficulty-options .difficulty-reward {
   color: var(--ink);
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   font-weight: 750;
   margin-top: 8px;
 }

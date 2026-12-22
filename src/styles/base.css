@@ -107,14 +107,14 @@ main:focus {
   color: var(--muted);
 }
 .small-note {
-  font-size: 12px;
+  font-size: 13px;
   line-height: 1.6;
 }
 .center {
   text-align: center;
 }
 .eyebrow {
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   font-weight: 750;
   letter-spacing: 0.14em;
   line-height: 1.7;
@@ -137,7 +137,7 @@ main:focus {
 .text-link {
   color: var(--green);
   font-weight: 650;
-  font-size: 13px;
+  font-size: 14px;
 }
 .text-link:hover {
   text-decoration: underline;
@@ -161,7 +161,7 @@ main > .text-link:first-child {
   }
 }
 .development-panel {
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
 }
 .development-panel pre {
   position: absolute;

@@ -13,7 +13,7 @@
 }
 .choice-recommendation > div > p:last-child {
   max-width: 620px;
-  font-size: 13px;
+  font-size: 14px;
   color: var(--muted);
 }
 .choice-recommendation .button {
@@ -28,7 +28,7 @@
 }
 .activity-card .activity-description {
   flex: 1;
-  font-size: 13px;
+  font-size: 14px;
 }
 .activity-history {
   display: flex;
@@ -37,26 +37,26 @@
   padding: 13px 0;
   margin-top: 16px;
   border-top: 1px solid var(--line);
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   color: var(--muted);
 }
 .activity-history strong {
   display: block;
   color: var(--ink);
   margin-bottom: 3px;
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
 }
 .activity-configuration {
   margin: 10px 0 14px;
 }
 .activity-configuration > span {
   display: block;
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   color: var(--muted);
 }
 .activity-configuration > strong {
   display: block;
-  font-size: 12px;
+  font-size: 13px;
   margin-top: 4px;
 }
 .activity-actions {
@@ -67,7 +67,7 @@
 }
 .activity-actions .button {
   min-height: 46px;
-  font-size: 12px;
+  font-size: 13px;
   white-space: normal;
   text-align: center;
 }
@@ -76,12 +76,12 @@
   align-items: center;
   justify-content: center;
   min-height: 44px;
-  font-size: 12px;
+  font-size: 13px;
 }
 .activity-length {
   padding-top: 10px;
   border-top: 1px solid var(--line);
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   color: var(--muted);
 }
 .choice-empty {
@@ -95,7 +95,7 @@
 .choice-empty p {
   margin: 12px 0 20px;
   color: var(--muted);
-  font-size: 14px;
+  font-size: 15px;
 }
 @media (max-width: 800px) {
   .choice-recommendation {

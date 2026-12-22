@@ -31,7 +31,7 @@
   z-index: 1;
 }
 .hero .badge {
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   letter-spacing: 0.11em;
   padding: 5px 10px;
   border-radius: 5px;
@@ -48,7 +48,7 @@
 }
 .hero-copy > p {
   color: var(--muted);
-  font-size: 13px;
+  font-size: 14px;
   line-height: 1.7;
 }
 .hero .button-row {
@@ -62,7 +62,7 @@
   background: var(--soft);
 }
 .hero-caption {
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   color: var(--muted);
   margin-top: 20px;
 }
@@ -80,7 +80,7 @@
   margin: 0 auto;
 }
 .art-label {
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   letter-spacing: 0.2em;
   color: var(--muted);
 }
@@ -123,11 +123,11 @@
   color: var(--muted);
 }
 .mode-number {
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   color: var(--muted);
 }
 .mode-card .eyebrow {
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   color: var(--muted);
   margin-top: 22px;
 }
@@ -142,13 +142,13 @@
   font-weight: 400;
 }
 .mode-card > p:not(.eyebrow) {
-  font-size: 12px;
+  font-size: 13px;
   line-height: 1.75;
   color: var(--muted);
   margin-top: 13px;
 }
 .mode-card .card-footer {
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   margin-top: 20px;
 }
 .home-bottom {
@@ -161,7 +161,7 @@
   font-size: 17px;
 }
 .continue-panel .subtle {
-  font-size: 12px;
+  font-size: 13px;
   margin-bottom: 17px;
 }
 .continue-panel .button-row {
@@ -173,7 +173,7 @@
 }
 .mini-progress .eyebrow {
   color: var(--muted);
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
 }
 .mini-progress > strong {
   font-size: 40px;
@@ -182,11 +182,11 @@
   letter-spacing: -0.06em;
 }
 .mini-progress > span {
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   color: var(--muted);
 }
 .mini-progress > p {
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   color: var(--muted);
   margin-top: auto;
   padding-top: 16px;

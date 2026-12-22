@@ -13,7 +13,7 @@
   margin: 10px 0;
 }
 .packet-scenario p {
-  font-size: 13px;
+  font-size: 14px;
   color: var(--muted);
 }
 .packet-scenario > .small-note {
@@ -27,11 +27,11 @@
   background: var(--soft);
   border-radius: 13px;
   padding: 17px;
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
 }
 .packet-route strong {
   display: block;
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   margin-top: 5px;
 }
 .packet-route b {
@@ -54,7 +54,7 @@
   background: var(--soft);
   padding: 11px 10px;
   color: var(--muted);
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
 }
 .packet-steps li > span {
   width: 20px;
@@ -65,7 +65,7 @@
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
 }
 .packet-steps .is-current {
   background: var(--green);
@@ -92,7 +92,7 @@
   margin-bottom: 15px;
 }
 .packet-task {
-  font-size: 14px;
+  font-size: 15px;
   color: var(--muted);
 }
 .packet-support {
@@ -100,7 +100,7 @@
   padding: 12px 15px;
   border-radius: 10px;
   background: var(--soft);
-  font-size: 12px;
+  font-size: 13px;
 }
 .packet-instruction {
   margin: 20px 0 13px;
@@ -128,13 +128,13 @@
 }
 .packet-token strong {
   display: block;
-  font-size: 13px;
+  font-size: 14px;
   line-height: 1.5;
 }
 .packet-token > span {
   display: block;
   color: var(--muted);
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   line-height: 1.5;
   margin-top: 5px;
 }
@@ -170,12 +170,12 @@
   color: var(--muted);
 }
 .packet-tray strong {
-  font-size: 13px;
+  font-size: 14px;
   display: block;
 }
 .packet-tray small {
   color: var(--muted);
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   display: block;
   margin-top: 4px;
 }
@@ -207,14 +207,14 @@
   animation: packet-arrival 0.25s ease-out;
 }
 .packet-envelope > span {
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   text-transform: uppercase;
   letter-spacing: 0.08em;
   font-weight: 700;
 }
 .packet-envelope > strong {
   display: block;
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   line-height: 1.5;
   margin: 5px 0 10px;
 }
@@ -251,7 +251,7 @@
   gap: 8px;
   align-items: center;
   margin: 18px 0;
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   color: var(--muted);
 }
 .packet-delivery.is-built {
@@ -262,7 +262,7 @@
   align-items: center;
   gap: 10px;
   color: var(--muted);
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   margin: 25px 0 15px;
 }
 .packet-wire > span {
@@ -300,7 +300,7 @@
 .packet-board > .text-link {
   margin-top: 20px;
   display: inline-block;
-  font-size: 12px;
+  font-size: 13px;
 }
 .packet-simulation-note {
   margin-top: 25px;
@@ -334,7 +334,7 @@
   .packet-steps li {
     flex-direction: column;
     text-align: center;
-    font-size: 0.75rem;
+    font-size: 0.8125rem;
   }
   .packet-board {
     padding: 20px;
@@ -361,11 +361,11 @@
   }
   .packet-route {
     padding: 12px 10px;
-    font-size: 0.75rem;
+    font-size: 0.8125rem;
     gap: 5px;
   }
   .packet-route strong {
-    font-size: 0.75rem;
+    font-size: 0.8125rem;
   }
   .packet-steps {
     grid-template-columns: repeat(3, 1fr);

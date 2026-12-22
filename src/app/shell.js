@@ -39,7 +39,9 @@ export function mountShell() {
               .join(''),
           )}
         </nav>
-        <a class="sidebar-story" href="#/story" aria-label="Mi red de casa">⌂ Mi red de casa</a>
+        <a class="sidebar-story" href="#/story" aria-label="Mi red de casa"
+          >${raw(icon('home'))}<span>Mi red de casa</span></a
+        >
         <div class="sidebar-footer">
           <span class="online-dot"></span>Aprende a tu ritmo<small
             >Sin cuenta · progreso local</small
@@ -49,7 +51,7 @@ export function mountShell() {
       <div class="app-workspace">
         <header class="topbar">
           <a class="topbar-search" href="#/explore/glossary" aria-label="Buscar un concepto"
-            >${raw(icon('explore'))}<span>Buscar un concepto</span></a
+            >${raw(icon('search'))}<span>Buscar un concepto</span></a
           >
           <div class="breadcrumb" id="breadcrumb" hidden></div>
           ${raw(profileMenu())}

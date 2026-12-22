@@ -36,8 +36,17 @@
   align-items: center;
   gap: 8px;
   min-height: 44px;
-  font-size: 12px;
+  min-width: min(300px, 32vw);
+  padding: 0 16px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--white);
+  font-size: 14px;
   color: var(--muted);
+}
+.topbar-search:hover {
+  border-color: var(--green);
+  color: var(--ink);
 }
 .topbar-search svg {
   width: 18px;
@@ -59,7 +68,7 @@
   gap: 12px;
   min-height: 44px;
   cursor: pointer;
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 650;
   list-style: none;
 }
@@ -67,8 +76,13 @@
   display: none;
 }
 .profile-menu > summary::after {
-  content: '⌄';
-  color: var(--muted);
+  content: '';
+  width: 7px;
+  height: 7px;
+  margin: -4px 4px 0 2px;
+  border: solid var(--muted);
+  border-width: 0 1.7px 1.7px 0;
+  rotate: 45deg;
 }
 .profile-panel {
   position: absolute;
@@ -87,7 +101,7 @@
 }
 .profile-panel label,
 .profile-panel > small {
-  font-size: 12px;
+  font-size: 13px;
 }
 .profile-panel input,
 .profile-panel select {
@@ -104,27 +118,30 @@
   margin: 14px 0;
 }
 .profile-panel #interface-status {
-  font-size: 12px;
+  font-size: 13px;
 }
 .sidebar-story {
+  display: flex;
+  align-items: center;
+  gap: 12px;
   margin-top: 28px;
   padding: 12px;
   border-top: 1px solid var(--line);
   color: var(--muted);
-  font-size: 13px;
+  font-size: 14px;
 }
 .save-status {
   position: absolute;
   right: 44px;
   bottom: 0;
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   color: var(--muted);
   pointer-events: none;
 }
 .home-greeting {
   margin-bottom: 16px;
   color: var(--muted);
-  font-size: 14px;
+  font-size: 15px;
 }
 .play-shortcuts {
   display: flex;
@@ -132,9 +149,10 @@
   align-items: start;
   gap: 12px;
   margin: 0 0 20px;
-  font-size: 13px;
+  font-size: 14px;
 }
 .play-shortcuts .class-entry {
+  border: 0;
   background: none;
   padding: 0;
   margin: 0;
@@ -167,7 +185,7 @@
 .chapter-picker nav small {
   width: 100%;
   color: var(--muted);
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
 }
 .locked-chapter {
   color: var(--muted);
@@ -192,11 +210,11 @@
   font-size: 19px;
 }
 .activity-card .card-top .badge {
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
 }
 .activity-card .activity-description {
   margin-bottom: 14px;
-  font-size: 13px;
+  font-size: 14px;
   line-height: 1.6;
 }
 .activity-details {
@@ -207,7 +225,7 @@
   cursor: pointer;
   min-height: 44px;
   padding: 12px 0;
-  font-size: 12px;
+  font-size: 13px;
   color: var(--green);
 }
 .activity-details summary:focus-visible {
@@ -218,7 +236,7 @@
   gap: 10px;
   list-style: none;
   padding: 0;
-  font-size: 12px;
+  font-size: 13px;
 }
 .activity-preview li {
   display: flex;
@@ -233,7 +251,7 @@
   height: 24px;
   flex-shrink: 0;
   background: var(--soft);
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
 }
 .activity-history {
   margin-top: 12px;
@@ -270,7 +288,7 @@
   padding: 16px 20px;
   border-radius: 14px;
   background: var(--soft);
-  font-size: 13px;
+  font-size: 14px;
   color: var(--green);
 }
 .story-map {
@@ -336,7 +354,7 @@
   border: 1px solid var(--line);
   border-radius: 12px;
   background: var(--white);
-  font-size: 12px;
+  font-size: 13px;
   box-shadow: var(--shadow);
   pointer-events: none;
 }
@@ -414,6 +432,8 @@
   }
   .topbar-search {
     width: 44px;
+    min-width: 44px;
+    padding: 0;
     justify-content: center;
   }
   .profile-menu summary {
@@ -421,7 +441,7 @@
   }
   .save-status {
     right: 18px;
-    font-size: 0.75rem;
+    font-size: 0.8125rem;
   }
   .sidebar-story {
     display: none;
@@ -444,7 +464,7 @@
     gap: 6px;
   }
   .activity-filters button {
-    font-size: 0.75rem;
+    font-size: 0.8125rem;
     padding: 8px 10px;
   }
   .lesson-next-dock {

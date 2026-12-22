@@ -37,7 +37,7 @@
 }
 .radar-label {
   fill: #294332;
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 650;
 }
 .radar-filters {
@@ -69,11 +69,11 @@
   display: flex;
   justify-content: space-between;
   gap: 12px;
-  font-size: 13px;
+  font-size: 14px;
 }
 .mastery-evidence small {
   display: block;
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   color: var(--muted);
   margin-top: 4px;
 }
@@ -114,12 +114,12 @@
   font-size: 16px;
 }
 .concept-badge p {
-  font-size: 13px;
+  font-size: 14px;
   color: var(--muted);
   margin: 8px 0;
 }
 .concept-badge small {
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   color: var(--ink);
 }
 .concept-badge .button {
@@ -160,14 +160,14 @@
 }
 .insight-grid span {
   color: var(--muted);
-  font-size: 12px;
+  font-size: 13px;
 }
 .insight-grid strong {
   font-size: 22px;
   margin: 8px 0;
 }
 .insight-grid small {
-  font-size: 12px;
+  font-size: 13px;
   color: var(--muted);
 }
 .failure-layers {
@@ -181,7 +181,7 @@
   gap: 12px;
   padding: 12px 0;
   border-bottom: 1px solid var(--line);
-  font-size: 13px;
+  font-size: 14px;
 }
 .failure-layers a {
   font-weight: 700;
@@ -200,7 +200,7 @@
   border: 1px solid var(--line);
   border-radius: 14px;
   background: var(--soft);
-  font-size: 14px;
+  font-size: 15px;
 }
 .life-counter {
   color: var(--ink);
@@ -222,7 +222,7 @@
 }
 .mode-options label {
   display: block;
-  font-size: 14px;
+  font-size: 15px;
   margin: 14px 0 7px;
 }
 .mode-options input:not([type='checkbox']) {
@@ -281,7 +281,7 @@
   margin: 12px 0;
 }
 .duel-response span {
-  font-size: 13px;
+  font-size: 14px;
 }
 .duel-score {
   border: 1px solid var(--line);
@@ -334,6 +334,6 @@
     font-size: 22px;
   }
   .mastery-evidence small {
-    font-size: 12px;
+    font-size: 13px;
   }
 }

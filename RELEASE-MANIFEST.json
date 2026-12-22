@@ -92,10 +92,6 @@
     "sha256": "13e71e4b34ca018b0ac20771443125d2a84e0256c04ab32a8ada344252237a48"
   },
   {
-    "path": "dist/assets/chunks/chunk-7IBNROTW.js",
-    "sha256": "172c72bc8c3a3cc196706641482f207a27ca86da36e676163d3ccd0b5f81ae90"
-  },
-  {
     "path": "dist/assets/chunks/chunk-FR43VHS5.js",
     "sha256": "501b209e071ea8670905f2941ca88a8010c9728466c4dcc5b98ef5926cdd38ea"
   },
@@ -142,10 +138,6 @@
   {
     "path": "dist/assets/chunks/chunk-OYWHQAO7.js",
     "sha256": "d89c2025cb19fd17900fe1eea8cbb5aa24acf6d68ca3b93ae53826f7917c3cb4"
-  },
-  {
-    "path": "dist/assets/chunks/chunk-P7HUFRLL.js",
-    "sha256": "3361a3b0b642c1b7319dde0412dfb866c7f4da71ea14cd9ca89a60483caa92a0"
   },
   {
     "path": "dist/assets/chunks/chunk-PXPQUW4L.js",
@@ -212,24 +204,8 @@
     "sha256": "17f1efb4aac89318eda11223494e7f7a7b5fb0251017e2bcccae265f5bc947b0"
   },
   {
-    "path": "dist/assets/class-SPCOCHN5.css",
-    "sha256": "99155085f6619bc8a1975540ca255fd4cefd668d5402bb3e7e6d59cb7ac4dff8"
-  },
-  {
-    "path": "dist/assets/core-7O62YHGI.css",
-    "sha256": "45b7661ee696e30ed31563247dbdb49cf6a094bdcfb66cb3e25926f3f9d07296"
-  },
-  {
     "path": "dist/assets/duel-7BABZRF4.js",
     "sha256": "e865750f59702cea9acba20e64e61a95c952ac5dc460bcd6ac8dc351fce1fdd3"
-  },
-  {
-    "path": "dist/assets/explore-77NNASVZ.js",
-    "sha256": "341aeb1a53c4574afa8496de7c163fa7e1d586937d502afc9059f5e51da20c50"
-  },
-  {
-    "path": "dist/assets/explore-EXLLI3CJ.css",
-    "sha256": "8c587f748edf22cc335dbb8b142d80e77c5a8e39fe80d489425a4d13705b0f9d"
   },
   {
     "path": "dist/assets/factory-MDG7Y5E5.js",
@@ -238,10 +214,6 @@
   {
     "path": "dist/assets/flashcards-PCJT4MVG.js",
     "sha256": "ccad5463cec4525de1deb586889fef1c7c2d295e3dbf195d08e680a018676331"
-  },
-  {
-    "path": "dist/assets/game-AGIK4Z54.css",
-    "sha256": "1ab8190cdfecee00d824c9d6305547cfcae427a6695728af255cc3c0c6d4036c"
   },
   {
     "path": "dist/assets/glossary-JKQYXRWT.js",
@@ -260,14 +232,6 @@
     "sha256": "6e17103921ed51591b3c6c0c217821888dac61d9554856574b26f44c7d6aa15d"
   },
   {
-    "path": "dist/assets/main-QAAQ4B7G.js",
-    "sha256": "fcc3cbaa82f8d9498b89149e3dbd3f282f12a5404763c07846197a03aed9d8d7"
-  },
-  {
-    "path": "dist/assets/matching-NM4Y7IC3.css",
-    "sha256": "e56f114b533925a6e398e58be05327f3dbf8896c902cd4f2f761e27131b743e7"
-  },
-  {
     "path": "dist/assets/matching-QGCWVLFK.js",
     "sha256": "11dd66403561c03d3d902a25c8f7f7990a8eccfaa3d717db60628b47122fedc7"
   },
@@ -276,24 +240,12 @@
     "sha256": "ac4c87a3f82fcda0f9395306fb5149352431ad5bedd91927cee3ce261f3a84a6"
   },
   {
-    "path": "dist/assets/packet-I6BTSBXF.css",
-    "sha256": "42b3f645480b07c660f5a60598490d66bc6de0918500f9e9a8a661626a1ec287"
-  },
-  {
     "path": "dist/assets/packet-J2TAYNZX.js",
     "sha256": "c36430a186375abc5aa57a6d628e8c4892f3a281dde0e5e086a09a6d478f2f13"
   },
   {
-    "path": "dist/assets/play-AC5DFWV5.js",
-    "sha256": "fd107740ce4919fc8a078535220bc71b35d62d21dcf673b903e42deaea8549a5"
-  },
-  {
     "path": "dist/assets/progress-4TKGRLTB.js",
     "sha256": "06270e6f78ccd65713b5a96454af5b98a06c30c8cc18ed584b0b25bc0219d2a8"
-  },
-  {
-    "path": "dist/assets/progress-Z3555X7D.css",
-    "sha256": "64e69bd65e1e778746f32fad39e688afabdef16c3e0b20ce2b3b5d68d91741bf"
   },
   {
     "path": "dist/assets/quiz-HGP6NH4B.js",
@@ -304,24 +256,12 @@
     "sha256": "bff53eaa3ac9316294639e0092273ae7eefd7a1c18ab53d8695fe41baf00a9c0"
   },
   {
-    "path": "dist/assets/setup-QRTYHMSZ.js",
-    "sha256": "1e73f3469f048ab8bceb745ee11eb2c724c595abd5b8152b8b112ca99abd244b"
-  },
-  {
     "path": "dist/assets/speedrun-YNSPWIRC.js",
     "sha256": "f55834f9b0c2b71f50df7e3fe12ebfebe6ff60c249a97c1ac30827a2daec25dc"
   },
   {
     "path": "dist/assets/story-UOQYUWKB.js",
     "sha256": "a0cee135eb28c0c655b28eb192af00c3979e76d0b1f500ab73284a3750de15d2"
-  },
-  {
-    "path": "dist/assets/study-6ZG4C2QA.css",
-    "sha256": "ae507ef51c91142d0012201348a40b3a1a35110b305d7240762e42c282eb21a6"
-  },
-  {
-    "path": "dist/assets/study-72RP37TK.js",
-    "sha256": "a5b1bc0aab083fb7997121dbcb297266b79152da282086ac65fe5295c8143732"
   },
   {
     "path": "dist/assets/survival-PNQ5SQNX.js",
@@ -428,16 +368,8 @@
     "sha256": "05b8832beeb3e65ba394de77500d11e10e70ee676a6b30f06a0c0520976a1e8d"
   },
   {
-    "path": "docs/estudio.png",
-    "sha256": "4820944f90e78436030021312bc2b3e1474e23396857a8a44207d1efa8b433cb"
-  },
-  {
     "path": "docs/historia-respuesta.png",
     "sha256": "d99580dcc6948b5ab23d9f1d97edfeed31728dab0384b2d0df1a31155d76071f"
-  },
-  {
-    "path": "docs/historia.png",
-    "sha256": "2a3001e17e22c9b8bdfc09b2761d859fa1903d2c4a7ec0b10f4cbf516a1298f0"
   },
   {
     "path": "docs/horizontal-3.9.png",
@@ -448,16 +380,8 @@
     "sha256": "dfe59fbb11d11c342904f0e0207e292dec4cc4e090a4b69cbf436895df2240d1"
   },
   {
-    "path": "docs/inicio.png",
-    "sha256": "a92fa266327c195ce1d97692b2bd7022a34f55bf786bf7e9c8eeaf89e958076d"
-  },
-  {
     "path": "docs/insignias.png",
     "sha256": "94ab7d4559589e35bfc6c56806458704d687859c2ffcf5ace25cceb07dabfc04"
-  },
-  {
-    "path": "docs/juegos.png",
-    "sha256": "e09c63616331bff5723967286eb3131857f4c4eb1aa6f2dac3a70fa0aaeb1ff5"
   },
   {
     "path": "docs/movil-estudio.png",

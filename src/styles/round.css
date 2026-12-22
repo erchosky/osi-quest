@@ -30,7 +30,7 @@
   display: flex;
   justify-content: space-between;
   gap: 12px;
-  font-size: 12px;
+  font-size: 13px;
   color: var(--muted);
   margin-bottom: 12px;
 }
@@ -89,7 +89,7 @@
   display: flex;
   flex-wrap: wrap;
   gap: 14px;
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   color: var(--muted);
   margin-top: 12px;
 }
@@ -109,7 +109,7 @@
   background: var(--layer-tint, var(--soft));
   border: 1px solid var(--layer-color, var(--line));
   color: var(--ink);
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 750;
 }
 .revealed-layer:before {
@@ -132,7 +132,7 @@
   background: var(--soft);
   border: 1px solid var(--line);
   color: var(--muted);
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
 }
 .mini-layer.is-active {
   background: var(--layer-tint);
@@ -149,7 +149,7 @@
   content: 'Responde para conectar la decisión con su capa.';
   display: block;
   color: var(--muted);
-  font-size: 12px;
+  font-size: 13px;
   text-align: center;
   padding-top: 30px;
 }
@@ -264,7 +264,7 @@
   gap: 12px;
   color: var(--muted);
   text-align: center;
-  font-size: 12px;
+  font-size: 13px;
 }
 .feedback-placeholder > span {
   letter-spacing: 6px;
@@ -272,7 +272,7 @@
   font-size: 15px;
 }
 .story-round-context summary {
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 700;
   cursor: pointer;
 }
@@ -297,7 +297,7 @@
   gap: 4px;
   flex-shrink: 0;
   width: 68px;
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   line-height: 1.35;
   font-weight: 750;
 }
@@ -311,11 +311,11 @@
 }
 .feedback-answer > span {
   display: block;
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   margin-bottom: 4px;
 }
 .feedback .feedback-answer > strong {
-  font-size: 14px;
+  font-size: 15px;
   line-height: 1.5;
 }
 .alternative-reasons {
@@ -328,7 +328,7 @@
   display: flex;
   align-items: center;
   cursor: pointer;
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 750;
 }
 .alternative-reasons summary::before {
@@ -350,7 +350,7 @@
   margin-top: 5px;
 }
 .quiz-actions .explanation-jump {
-  font-size: 12px;
+  font-size: 13px;
 }
 .round-active .button,
 .round-active .exam-number,
@@ -385,7 +385,7 @@
   .game-panel .quiz-actions > .button,
   .game-panel .duel-actions > .button {
     min-height: 48px;
-    font-size: 12px;
+    font-size: 13px;
     padding: 11px 13px;
   }
   .game-panel .quiz-actions > #next-question,
@@ -396,14 +396,14 @@
   .game-panel .answer {
     position: relative;
     padding-bottom: 30px;
-    font-size: 14px;
+    font-size: 15px;
   }
   .game-panel .answer-mark {
     position: absolute;
     right: 12px;
     bottom: 8px;
     width: auto;
-    font-size: 0.75rem;
+    font-size: 0.8125rem;
   }
   #question-feedback {
     scroll-margin-top: 16px;
@@ -455,7 +455,7 @@
   flex-wrap: wrap;
   gap: 8px 16px;
   margin-bottom: 12px;
-  font-size: 14px;
+  font-size: 15px;
 }
 .speedrun-panel .question-eyebrow > .eyebrow,
 .speedrun-panel .streak-badge {

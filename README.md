@@ -1,36 +1,42 @@
 # OSI Quest
 
+**El modelo OSI con ejemplos de casa, juegos y una historia por capítulos.**
+
+![Inicio de OSI Quest con las siete capas](docs/capturas/inicio.webp)
+
+| Estado | Dónde funciona | Hecho con |
+| --- | --- | --- |
+| 👌🏼 Hecho y funcionando | Navegador, también sin conexión | HTML, CSS y JavaScript sin frameworks |
+
 El modelo OSI es de esas cosas que puedes memorizar para el examen y al día siguiente no acordarte de nada. Así que hice una webapp para aprenderlo de otra forma, viendo qué pasa desde que mandas algo por la red hasta que llega al otro lado.
 
 Tiene lecciones con ejemplos del día a día, una historia en la que vas montando tu propia red de casa, juegos, retos, repasos y seguimiento del progreso. La idea es que entiendas por qué existe cada capa y no simplemente que te aprendas los siete nombres.
 
+[Así se ve](#así-se-ve) · [Qué puedes hacer](#qué-puedes-hacer) · [Por dónde empezaría](#por-dónde-empezaría) · [Cómo arrancarlo](#cómo-arrancarlo) · [Experiencia y niveles](#experiencia-y-niveles) · [Tu red de casa, capítulo a capítulo](#tu-red-de-casa-capítulo-a-capítulo) · [Nuevas formas de practicar](#nuevas-formas-de-practicar) · [Retos de clase](#retos-de-clase)
 
-Una aplicación en español para aprender redes desde cero y comprender las siete capas del modelo OSI con ejemplos, lecciones y actividades.
+## Así se ve
 
-Combina estudio guiado, juegos, repaso y seguimiento del progreso. La versión 3.9.5 mejora el rendimiento cuando se acumula historial; consulta [sus cambios](docs/RENDIMIENTO-3.9.5.md).
+**Estudiar**
 
-![Pantalla de inicio de OSI Quest](docs/inicio.png)
+![Ruta de aprendizaje de 18 lecciones](docs/capturas/estudiar.webp)
 
-[Qué puedes hacer](#qué-puedes-hacer) · [Experiencia y niveles](#experiencia-y-niveles) · [Tu red de casa, capítulo a capítulo](#tu-red-de-casa-capítulo-a-capítulo) · [Nuevas formas de practicar](#nuevas-formas-de-practicar) · [Retos de clase](#retos-de-clase) · [Arrancar en tu ordenador](#arrancar-en-tu-ordenador)
+**Jugar**
 
----
+![Selector con quince actividades](docs/capturas/jugar.webp)
 
-## Por dónde empezaría
+**Tu red de casa**
 
-Si vienes de clase, yo empezaría por la historia de montar una red en casa. Después puedes saltar a un reto concreto o volver al repaso de una capa. Me interesa que puedas explicar qué ocurre en cada paso con un ejemplo, como cuando el móvil se conecta al router.
+![Modo historia para construir una red doméstica](docs/capturas/red-de-casa.webp)
 
-## Cómo se ve
+**Explorar**
 
-Saqué estas capturas en Chrome con un progreso de prueba. La última muestra cómo se adapta la vista a 400 × 864.
+![Laboratorios y diccionario de redes](docs/capturas/explorar.webp)
 
-![Inicio](docs/demo/osi-01-inicio.webp)
+**En el móvil**
 
-- [Inicio](docs/demo/osi-01-inicio.webp)
-- [Estudiar](docs/demo/osi-02-estudio.webp)
-- [Juegos](docs/demo/osi-03-juegos.webp)
-- [Mi red de casa](docs/demo/osi-04-red-de-casa.webp)
-- [Mi progreso](docs/demo/osi-05-progreso.webp)
-- [Progreso en móvil emulado](docs/demo/osi-06-movil.webp)
+<img src="docs/capturas/movil.webp" alt="Inicio en un móvil" width="300">
+
+*Capturas en Chrome con una partida nueva.*
 
 ## Qué puedes hacer
 
@@ -49,7 +55,28 @@ El banco contiene **181 preguntas de actividad**, incluidas 9 decisiones de caso
 
 **Une las conexiones** añade 28 variantes de asociación: dos situaciones por capa y dificultad. Cada ronda propone siete conexiones, que puedes resolver seleccionando tarjetas y capas o arrastrándolas. **Construye el envío** recorre seis etapas de una petición HTTP sobre TCP, IPv4 y Ethernet: petición, puerto, entrega fiable, destino IP, siguiente salto local y señales. Las piezas y sus explicaciones muestran cómo encajan las funciones; el ejemplo es una simulación conceptual y no envía tráfico real.
 
-![Selector de actividades](docs/juegos.png)
+## Por dónde empezaría
+
+Si vienes de clase, yo empezaría por la historia de montar una red en casa. Después puedes saltar a un reto concreto o volver al repaso de una capa. Me interesa que puedas explicar qué ocurre en cada paso con un ejemplo, como cuando el móvil se conecta al router.
+
+## Cómo arrancarlo
+
+Necesitas **Node.js 22 o posterior**. No se necesitan claves ni cuentas. La app publicada no tiene dependencias externas en tiempo de ejecución; esbuild se instala como herramienta de desarrollo para preparar la web.
+
+```sh
+npm ci --ignore-scripts
+npm run dev
+```
+
+Abre `http://127.0.0.1:5173`. Si ese puerto está ocupado:
+
+```sh
+npm run dev -- --port 5180
+```
+
+La interfaz se adapta a ordenador, tableta y móvil. En las preguntas, **A–D** eligen la opción correspondiente. Los controles también se pueden usar con **Tab** y **Enter**, y las actividades de arrastre ofrecen selección por clic o toque. **Mayús+F** cambia la pantalla completa y **Esc** permite salir cuando el navegador lo admite. Los atajos no interfieren al escribir en campos de texto.
+
+Los módulos JavaScript se deben servir mediante HTTP: no abras `index.html` directamente con doble clic.
 
 ## Experiencia y niveles
 
@@ -67,11 +94,7 @@ La **X** abre un panel con **Pausar**, **Salir y perder la ronda** y **Seguir ju
 
 En móvil, «Siguiente» y el acceso a la explicación están siempre al alcance. Las respuestas reveladas siguen disponibles con teclado y distinguen la correcta y tu error con texto y símbolos. Las lecciones prácticas recorren una URL, Wi-Fi, los equipos de casa, velocidad, seguridad y errores del navegador.
 
-![Estudio con índice y marcador](docs/estudio.png)
-
 ## Tu red de casa, capítulo a capítulo
-
-![Mapa interactivo de la red de casa](docs/historia.png)
 
 Comienza con el cable y la señal; incorpora Wi-Fi y red local, router y direcciones, DNS, petición web y transporte, protección y formatos, y diagnóstico de la red completa. Cada capítulo explica la idea con una situación y una analogía del día a día. Después decides qué hacer en tres preguntas con pistas y explicación. Dos aciertos permiten construir la pieza y abrir sus actividades.
 
@@ -109,25 +132,6 @@ El código fija la actividad, la dificultad, el recorrido o caso elegido, la sel
 Los retos de clase conservan sus actividades de preguntas, examen, orden, conexiones, envío y casos. Los nuevos modos de supervivencia, duelo e insignias se abren desde sus propias tarjetas. Los retos de clase no dependen del historial personal. El repaso adaptativo y las tarjetas quedan fuera porque se adaptan a cada persona. Los resultados permanecen en cada navegador: no hay clasificación compartida, sincronización en directo ni recepción de notas por parte de un profesor.
 
 Un enlace publicado funciona para toda la clase. Una dirección `127.0.0.1` solo funciona en el ordenador que sirve la app: en ese caso, comparte el **código** y usad copias de la misma versión, o publica primero en GitHub Pages.
-
-## Arrancar en tu ordenador
-
-Necesitas **Node.js 22 o posterior**. No se necesitan claves ni cuentas. La app publicada no tiene dependencias externas en tiempo de ejecución; esbuild se instala como herramienta de desarrollo para preparar la web.
-
-```sh
-npm ci --ignore-scripts
-npm run dev
-```
-
-Abre `http://127.0.0.1:5173`. Si ese puerto está ocupado:
-
-```sh
-npm run dev -- --port 5180
-```
-
-La interfaz se adapta a ordenador, tableta y móvil. En las preguntas, **A–D** eligen la opción correspondiente. Los controles también se pueden usar con **Tab** y **Enter**, y las actividades de arrastre ofrecen selección por clic o toque. **Mayús+F** cambia la pantalla completa y **Esc** permite salir cuando el navegador lo admite. Los atajos no interfieren al escribir en campos de texto.
-
-Los módulos JavaScript se deben servir mediante HTTP: no abras `index.html` directamente con doble clic.
 
 ## Comprobar y preparar la web
 
@@ -175,25 +179,6 @@ El proyecto usa rutas con `#` y recursos relativos: funciona también cuando Pag
 
 El proyecto está disponible en este repositorio de GitHub. Revisa la configuración indicada en la documentación antes de publicar tu propia copia.
 
-## Organización
-
-```text
-src/
-  app/            Arranque, navegación y estructura común
-  components/     Piezas de interfaz compartidas
-  data/           Lecciones, capas, preguntas, tarjetas y referencias
-  domain/         Reglas del juego y selección/repaso, sin DOM
-  features/       Pantallas y controles agrupados por función
-  services/       Persistencia, validación de copias y descargas
-  styles/         Diseño separado por pantalla y responsabilidad
-scripts/          Servidor local, comprobación y compilación
-tests/            Pruebas con el ejecutor nativo de Node.js
-docs/             Arquitectura y validación
-.github/workflows/ Verificación y publicación manual
-```
-
-Consulta [la arquitectura](docs/ARQUITECTURA.md) para ampliar el proyecto sin mezclar las responsabilidades.
-
 ## Guardado y privacidad
 
 El progreso se almacena localmente en el navegador. No hay servidor de cuentas, analítica ni sincronización entre dispositivos. Puedes exportar una copia JSON e importarla; reemplazar o borrar el progreso siempre requiere confirmación.
@@ -229,3 +214,22 @@ Jugar reúne una recomendación, las 15 actividades en tarjetas compactas y un s
 Los estilos de producción se comparan con desarrollo en cinco anchuras; la compilación impide duplicar grupos y respeta la misma cascada al visitar pantallas en diferente orden. Progreso y Clase usan metadatos y huellas generadas, sin cargar todo el banco. `npm run test:visual` y `npm run test:interface` forman parte de las pruebas de producción.
 
 [Revisión y prioridades 3.7](docs/PRIORIDADES-3.7.md) detalla las 20 mejoras de interfaz y el estado de cada propuesta del adjunto. [Cambios](CHANGELOG.md) resume esta entrega.
+
+## Cómo está organizado
+
+```text
+src/
+  app/            Arranque, navegación y estructura común
+  components/     Piezas de interfaz compartidas
+  data/           Lecciones, capas, preguntas, tarjetas y referencias
+  domain/         Reglas del juego y selección/repaso, sin DOM
+  features/       Pantallas y controles agrupados por función
+  services/       Persistencia, validación de copias y descargas
+  styles/         Diseño separado por pantalla y responsabilidad
+scripts/          Servidor local, comprobación y compilación
+tests/            Pruebas con el ejecutor nativo de Node.js
+docs/             Arquitectura y validación
+.github/workflows/ Verificación y publicación manual
+```
+
+Consulta [la arquitectura](docs/ARQUITECTURA.md) para ampliar el proyecto sin mezclar las responsabilidades.

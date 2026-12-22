@@ -16,7 +16,7 @@
 }
 .class-entry p,
 .class-round span {
-  font-size: 13px;
+  font-size: 14px;
   color: var(--muted);
 }
 .class-grid {
@@ -35,7 +35,7 @@
 }
 .class-form label {
   display: block;
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 700;
   margin: 20px 0 8px;
 }
@@ -49,7 +49,7 @@
   color: var(--ink);
   padding: 13px;
   font: inherit;
-  font-size: 14px;
+  font-size: 15px;
 }
 .class-form input:focus,
 .class-form select:focus {
@@ -65,7 +65,7 @@
 }
 .class-error {
   color: var(--ink);
-  font-size: 14px;
+  font-size: 15px;
   margin: 14px 0;
 }
 .class-error:empty {
@@ -96,7 +96,7 @@
   gap: 16px;
   flex-wrap: wrap;
   align-items: center;
-  font-size: 14px;
+  font-size: 15px;
 }
 .class-copy-row {
   display: flex;
@@ -119,7 +119,7 @@
   flex: 1;
   min-width: 220px;
   color: var(--muted);
-  font-size: 14px;
+  font-size: 15px;
 }
 .class-round {
   padding: 14px 20px;
@@ -130,7 +130,7 @@
   overflow-wrap: anywhere;
 }
 .class-round strong {
-  font-size: 14px;
+  font-size: 15px;
   margin-bottom: 4px;
 }
 @media (max-width: 850px) {
