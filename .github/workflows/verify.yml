@@ -78,12 +78,16 @@ jobs:
           retention-days: 7
           if-no-files-found: ignore
 
+      # upload-artifact no admite rutas con «..»: el ZIP se crea fuera del proyecto y se trae aquí.
+      - name: Traer el ZIP a la carpeta de trabajo
+        run: mkdir -p work/release && cp ../osi-quest-github-v*.zip ../osi-quest-github-v*.zip.sha256 work/release/
+
       - name: Guardar ZIP y SHA-256 verificados
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: osi-quest-github-node-${{ matrix.node }}
           path: |
-            ../osi-quest-github-v*.zip
-            ../osi-quest-github-v*.zip.sha256
+            work/release/osi-quest-github-v*.zip
+            work/release/osi-quest-github-v*.zip.sha256
           retention-days: 14
           if-no-files-found: error
