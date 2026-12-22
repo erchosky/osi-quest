@@ -4,6 +4,8 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { resolve, relative } from 'node:path';
 import { gzipSync } from 'node:zlib';
 export async function buildReport(root, destination, assets) {
+  // The instrumented build carries test hooks nobody downloads: budgets only judge the real one.
+  const instrumented = relative(root, destination) === 'dist-test';
   const files = await Promise.all(
     Object.entries(assets.outputs).map(async ([path, metadata]) => {
       const bytes = await readFile(resolve(root, path));
@@ -32,7 +34,10 @@ export async function buildReport(root, destination, assets) {
   const startup = dependencies([assets.main, assets.renderer, assets.css]);
   const startupSet = new Set(startup);
   const gzip = (paths) => paths.reduce((sum, path) => sum + (byPath.get(path)?.gzipBytes ?? 0), 0);
-  assert.ok(gzip(startup) < 55 * 1024, 'Initial assets exceed the 55 KiB gzip budget');
+  assert.ok(
+    instrumented || gzip(startup) < 55 * 1024,
+    'Initial assets exceed the 55 KiB gzip budget',
+  );
   const screens = Object.fromEntries(
     Object.entries(assets.styles)
       .filter(([name]) => name !== 'home')
@@ -44,7 +49,7 @@ export async function buildReport(root, destination, assets) {
         );
         const bytes = gzip(paths);
         const budget = (name === 'play' ? 30 : name === 'study' ? 32 : 40) * 1024;
-        assert.ok(bytes < budget, `${name} exceeds its incremental gzip budget`);
+        assert.ok(instrumented || bytes < budget, `${name} exceeds its incremental gzip budget`);
         return [name, { gzipBytes: bytes, budget, files: paths }];
       }),
   );
@@ -62,12 +67,7 @@ export async function buildReport(root, destination, assets) {
   };
   await mkdir(resolve(root, 'work/build'), { recursive: true });
   await writeFile(
-    resolve(
-      root,
-      relative(root, destination) === 'dist-test'
-        ? 'work/build/report-test.json'
-        : 'work/build/report.json',
-    ),
+    resolve(root, instrumented ? 'work/build/report-test.json' : 'work/build/report.json'),
     JSON.stringify(report, null, 2),
   );
   return report;
