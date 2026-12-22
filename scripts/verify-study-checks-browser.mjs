@@ -69,7 +69,12 @@ try {
       );
       if (!correct) {
         assert.ok(text.includes(check.reasons[selected]), `${id}:${selected}: selected reason`);
-        await page.locator(`[data-check="${check.correctIndex}"]`).click({ force: true });
+        // Activate the button itself: a forced click goes to coordinates and may hit whatever covers them.
+        const lesson = page.url();
+        await page
+          .locator(`[data-check="${check.correctIndex}"]`)
+          .evaluate((button) => button.click());
+        assert.equal(page.url(), lesson, 'A second click must stay in the lesson');
         assert.equal(await feedback.innerText(), text, 'A second click must not replace feedback');
       }
       assert.equal(await page.locator('[data-check][aria-disabled="true"]').count(), 4);
